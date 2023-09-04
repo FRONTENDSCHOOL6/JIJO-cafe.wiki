@@ -1,5 +1,5 @@
 ## 프로젝트 소개
-메가 커피 사이트를 베이스로한 JIJO COFFEE 사이트 입니다 👍 
+메가 커피 사이트를 베이스로한 JIJO COFFEE 사이트 입니다 👉
 [프로젝트 기획 발표 PPT](https://www.canva.com/design/DAFtcjzh-Dc/qE9iRoUMbkgWTtibdualQQ/edit?utm_content=DAFtcjzh-Dc&utm_campaign=designshare&utm_medium=link2&utm_source=sharebutton)
 
 
