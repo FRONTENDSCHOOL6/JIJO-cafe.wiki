@@ -191,6 +191,9 @@ PR이 다음 요구 사항을 충족하는지 확인하세요.
 
 ### 데이터베이스 ERD 구성
 
+![image](https://github.com/FRONTENDSCHOOL6/JIJO-cafe/assets/110586669/529852b8-ce68-4c15-adce-202ce93be192)
+
+
 ### 폴더구성
 **📂 api**
 
