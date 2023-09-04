@@ -5,7 +5,7 @@
 
 ![Flow-chart](https://cdn.discordapp.com/attachments/1145989728609505300/1148141965108580362/image.png)
 
-<br / >
+<br />
 
 ## 데이터베이스 ERD 구성
 
