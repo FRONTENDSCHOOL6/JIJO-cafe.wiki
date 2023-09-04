@@ -3,10 +3,12 @@
 
 👉 [프로젝트 기획 발표 PPT](https://www.canva.com/design/DAFtcjzh-Dc/qE9iRoUMbkgWTtibdualQQ/edit?utm_content=DAFtcjzh-Dc&utm_campaign=designshare&utm_medium=link2&utm_source=sharebutton)
 
-
+<br />
 
 ### 와이어프레임
 ![와이어프레임](https://cdn.discordapp.com/attachments/1145989728609505300/1148141965108580362/image.png)
+
+<br />
 
 ### 데이터베이스 ERD 구성
 
