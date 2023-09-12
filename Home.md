@@ -3,7 +3,7 @@
 
 👉 [프로젝트 기획 발표 PPT](https://www.canva.com/design/DAFtcjzh-Dc/qE9iRoUMbkgWTtibdualQQ/edit?utm_content=DAFtcjzh-Dc&utm_campaign=designshare&utm_medium=link2&utm_source=sharebutton)
 
-👉 [15지조👊만의 코딩 컨벤션](https://github.com/FRONTENDSCHOOL6/JIJO-cafe/wiki/Codding-Convention)
+👉 [15지조👊 코딩 컨벤션](https://github.com/FRONTENDSCHOOL6/JIJO-cafe/wiki/Codding-Convention)
 
-
+👉 [15지조👊 프로젝트 진행상황](https://github.com/FRONTENDSCHOOL6/JIJO-cafe/wiki/Project-Progress)
 
