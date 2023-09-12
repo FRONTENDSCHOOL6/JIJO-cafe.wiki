@@ -34,6 +34,7 @@
 <hr />
 
 🥕 **네이밍 컨벤션**
+
 폴더 네이밍은 소문자로만 구성되어야 한다
 
 lib/dom, js/common
@@ -43,10 +44,13 @@ typeOf.js,bindEvent.js
 이미지 파일들은 해당브랜치명과 + 스네이크케이스로만 구성되어야 한다
 
 main_image, category_image
+
 🥕 **클래스 네이밍컨벤션**
+
 HTML/CSS 파일 내에서 클래스명은 케밥케이스로 구성되어야 한다
 
 kebab-case
+
 🥕 **Javascript 네이밍 컨벤션**
 함수 정의
 
@@ -58,6 +62,7 @@ kebab-case
 Boolean
 
 Boolean값은 전부 is~으로 구성되어야 한다
+
 **네이밍 컨벤션**
 
 폴더 네이밍은 소문자로만 구성되어야 한다
