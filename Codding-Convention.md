@@ -68,15 +68,15 @@ Boolean값은 전부 is~으로 구성되어야 한다
 
 폴더 네이밍은 소문자로만 구성되어야 한다
 
-**-** `lib/dom`, `js/common`
+**`lib/dom`, `js/common`**
 
-****파일 네이밍은 카멜케이스로만 구성되어야 한다
+**파일 네이밍은 카멜케이스로만 구성되어야 한다**
 
-**-** `typeOf.js`,`bindEvent.js`
+**`typeOf.js`,`bindEvent.js`**
 
 ****이미지 파일들은 `해당브랜치명`과 + `스네이크케이스`로만 구성되어야 한다
 
-**-** `main_image`, `category_image`
+**`main_image`, `category_image`**
 
 **Javascript 네이밍 컨벤션**
 
