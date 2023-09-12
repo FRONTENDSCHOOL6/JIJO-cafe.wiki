@@ -74,7 +74,7 @@ Boolean값은 전부 is~으로 구성되어야 한다
 
 **`typeOf.js`,`bindEvent.js`**
 
-****이미지 파일들은 `해당브랜치명`과 + `스네이크케이스`로만 구성되어야 한다
+**이미지 파일들은 `해당브랜치명`과 + `스네이크케이스`로만 구성되어야 한다**
 
 **`main_image`, `category_image`**
 
@@ -82,7 +82,7 @@ Boolean값은 전부 is~으로 구성되어야 한다
 
 함수 정의
 
-****- 익명 함수(`anonymous function`)는 화살표 함수로(`arrow function`), 이름 있는 함수(`named function`)는 `function` 키워드로 정의
+**- 익명 함수(`anonymous function`)는 화살표 함수로(`arrow function`), 이름 있는 함수(`named function`)는 `function` 키워드로 정의**
 - 이벤트 리스너 관련 함수는 (`handle~`)로 구성되어야 한다
 - 어떤 값을 가져오는 것과 관련된 함수는 (`get~`)로 구성되어야 한다
 - 어떤 값을 세팅하는 것과 관련된 함수는 (`set~`)로 구성되어야 한다
