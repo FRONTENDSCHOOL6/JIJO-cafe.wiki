@@ -38,6 +38,7 @@
 폴더 네이밍은 소문자로만 구성되어야 한다
 
 lib/dom, js/common
+
 파일 네이밍은 카멜케이스로만 구성되어야 한다
 
 typeOf.js,bindEvent.js
