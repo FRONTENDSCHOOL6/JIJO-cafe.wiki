@@ -12,3 +12,4 @@
 
 👉 [15지조👊 프로젝트 진행상황](https://github.com/FRONTENDSCHOOL6/JIJO-cafe/wiki/Project-Progress)
 
+👉 [15지조👊 최적화 일지](https://github.com/FRONTENDSCHOOL6/JIJO-cafe/wiki/Optimization)
