@@ -205,68 +205,6 @@ plugins: [
 
 <hr />
 
- **react-icons 번들파일 최적화**
-
-**react-icons는 번들 용량이 매우 크다**
-
-![Untitled](https://prod-files-secure.s3.us-west-2.amazonaws.com/272b012a-e87d-473c-b817-b18213680590/5cad8f89-0dd7-44d7-8223-2a05fd13c9ed/Untitled.png)
-
-**대신에 @react-icons/all-files 설치**
-
-- 아이콘 별로 자바스크립트 파일을 별도로 가지고 있기 때문에,
-- 빌드 시 트리쉐이킹 방식으로 더 적은 크기의 chunk를 만들 수 있다.
-
-```jsx
-$ pnpm i -D @react-icons/all-files
-```
-
-**기존 임포트했던 코드**
-
-```jsx
-**import {AiFillEyeInvisible} from "react-icons/ai";**
-
-function EyeClosed({...props}) {
-  return (
-    <>
-      <AiFillEyeInvisible
-        color="#181818"
-        size="1.5rem"
-        type="button"
-        cursor="pointer"
-        role="button"
-        aria-label="비밀번호 보기"
-        {...props}
-      />
-    </>
-  );
-}
-
-export default EyeClosed;pnpm add -D @react-icons/all-files
-```
-
-**@react-icons/all-files 후 import 경로 수정**
-
-```jsx
-**import {AiFillEyeInvisible} from "@react-icons/all-files/ai/AiFillEyeInvisible";**
-function EyeClosed({...props}) {
-  return (
-    <>
-      <AiFillEyeInvisible
-        color="#181818"
-        size="1.5rem"
-        type="button"
-        cursor="pointer"
-        role="button"
-        aria-label="비밀번호 보기"
-        {...props}
-      />
-    </>
-  );
-}
-
-export default EyeClosed;
-```
-
 
 **build/rollupOptions/output/manualChunks에서 라이브러리 청크**
 
