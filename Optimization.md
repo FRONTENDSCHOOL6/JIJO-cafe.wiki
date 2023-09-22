@@ -40,6 +40,10 @@ function LazyImage() {
 export default LazyImage;
 ```
 
+**이미지 확장자 변경**
+
+- 기존 PocketHost 서버에 올라와 있던 `.jpg` 확장자명을 가지고 있는 이미지들을 `.webp`파일로 변형 후 업로드하였다.
+
 <br />
 
 ## 🍩 폰트 최적화
